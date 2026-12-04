@@ -1,3 +1,5 @@
+> Maintained in [chirag127/tiktok-live-chat-userscript](https://github.com/chirag127/tiktok-live-chat-userscript). [Install](https://raw.githubusercontent.com/chirag127/tiktok-live-chat-userscript/main/tiktok-live-chat.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # TikTok Live Chat Log
 
 Records live chat into a filterable log with pause, per-user filter and gift highlighting.
@@ -7,7 +9,7 @@ Records live chat into a filterable log with pause, per-user filter and gift hig
 Follow the [install guide](https://github.com/chirag127/userscript-install-guide), then install:
 
 ```
-https://github.com/chirag127/tiktok-live-chat-userscript/raw/main/tiktok-live-chat-userscript.user.js
+https://raw.githubusercontent.com/chirag127/tiktok-live-chat-userscript/main/tiktok-live-chat.user.js
 ```
 
 ## Usage

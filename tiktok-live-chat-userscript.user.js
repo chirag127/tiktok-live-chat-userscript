@@ -8,9 +8,9 @@
 // @match        https://www.tiktok.com/*
 // @icon         https://www.tiktok.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/tiktok-live-chat-userscript
-// @supportURL   https://github.com/chirag127/tiktok-live-chat-userscript/issues
-// @downloadURL  https://github.com/chirag127/tiktok-live-chat-userscript/raw/main/tiktok-live-chat-userscript.user.js
-// @updateURL    https://github.com/chirag127/tiktok-live-chat-userscript/raw/main/tiktok-live-chat-userscript.user.js
+// @supportURL  https://github.com/chirag127/tiktok-live-chat-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/tiktok-live-chat-userscript/main/tiktok-live-chat.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/tiktok-live-chat-userscript/main/tiktok-live-chat.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle

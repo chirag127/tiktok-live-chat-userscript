@@ -27,3 +27,24 @@ Open a live stream, press the 💬 chip (Alt+C), use Pause/CSV/JSON.
 Clean: read-only.
 
 Part of the [userscript collection](https://github.com/chirag127/userscript-install-guide).
+
+## Run and test
+
+No build and no dependencies. Check syntax locally:
+
+```
+node --check tiktok-live-chat.user.js
+```
+
+No output and exit code 0 means the syntax is valid. This does not test live-site behavior.
+
+## Configuration
+
+None. The script has `@grant none` and keeps no settings. Chat selectors and the 5000-row cap are constants in the source.
+
+## Project layout
+
+- `tiktok-live-chat.user.js` - the userscript (install target).
+- `tiktok-live-chat-userscript.user.js` - byte-identical copy.
+- `AGENTS.md` - agent rules.
+- `okf/` - knowledge bundle.

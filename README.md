@@ -47,6 +47,5 @@ None. The script has `@grant none` and keeps no settings. Chat selectors are the
 ## Project layout
 
 - `tiktok-live-chat.user.js` - the userscript (install target).
-- `tiktok-live-chat-userscript.user.js` - byte-identical copy.
 - `AGENTS.md` - agent rules.
 - `okf/` - knowledge bundle.
